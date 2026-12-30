@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>בדיקת אנגלית ביומן שלהבות</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&display=swap">
+<style>
+@font-face{font-family:Tamlil;src:local('Fb Tamlil'),local('FbTamlil-Regular')}
+:root{color-scheme:light;--p:#513996;--pk:#EE2D5F;--g:#3F8A2B;--y:#FBB619}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:90px}
+body{margin:0;background:#fff;color:#2b2050;font:17px/1.5 Tamlil,Rubik,sans-serif;padding-bottom:40px}
+button,input,textarea{font:inherit}button{cursor:pointer;min-height:44px;border-radius:12px;border:2px solid var(--p);background:#fff;color:var(--p);padding:6px 16px;font-weight:500}
+:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+header{background:var(--p);color:#fff;padding:14px 18px 26px;position:relative}
+header>div,main,.bar>div{max-width:860px;margin:auto}
+.bh{text-align:right;font-size:14px}h1{font-size:34px;line-height:1.1;margin:6px 0 12px}
+header p{margin:4px 0;max-width:62ch}
+.bar{position:sticky;top:0;z-index:5;background:var(--y);padding:8px 18px}
+.bar>div{display:flex;align-items:center;gap:12px;justify-content:space-between;font-weight:700}
+.bar button{border-color:#2b2050;color:#2b2050;padding:4px 14px}
+main{padding:0 18px}h2{color:var(--pk);font-size:27px;margin:34px 0 4px}
+.c{padding:18px 0;border-bottom:2px solid #e6e0f5}
+.he{font-size:19px;font-weight:700}.src{font-size:15px;color:#665b8a;font-weight:400}
+.en{direction:ltr;text-align:left;font-size:23px;line-height:1.9;margin:8px 0;font-family:Rubik,sans-serif}
+.w{display:inline-block;min-height:40px;border:0;border-bottom:2px dotted #a99bd6;border-radius:6px;background:none;color:inherit;padding:0 3px;margin:0 2px;font-weight:400;line-height:1.5}
+.w:hover,.w.sel{background:#ffe9a8}.w del{color:var(--pk);opacity:.75}.w ins{color:var(--g);text-decoration:none;font-weight:700;margin-left:5px}
+.act{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.ok[aria-pressed=true]{background:var(--g);border-color:var(--g);color:#fff}
+.st{font-weight:700;color:var(--pk)}
+.ed{background:#f3effc;border-radius:14px;padding:12px;margin:8px 0 12px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.ed input{flex:1 1 170px}.ed input,textarea{direction:ltr;text-align:left;font-size:18px;min-height:44px;border:2px solid #a99bd6;border-radius:10px;padding:6px 10px;background:#fff;color:inherit}
+.ed b{flex-basis:100%}textarea{width:100%}.del{border-color:var(--pk);color:var(--pk)}.pri{background:var(--p);color:#fff}
+#rep{background:#f3effc;margin:40px -18px 0;padding:22px 18px;border-radius:18px}#rep h2{margin-top:0}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#fff;border-radius:12px;padding:14px;font:inherit;font-size:16px;unicode-bidi:plaintext;text-align:start}
+a.wa{display:inline-flex;align-items:center;min-height:48px;border-radius:12px;background:var(--g);color:#fff;font-weight:700;padding:6px 20px;text-decoration:none}
+</style></head><body>
+<header><div><div class="bh">ב"ה</div><h1>בדיקת האנגלית ביומן שלהבות</h1>
+<p>התרגומים כאן הם של קלוד בלבד, ולכן חשוב שתעברי עליהם.</p>
+<p><b>המשפט טוב?</b> לוחצים "✓ טוב". <b>משהו לא מדויק?</b> לוחצים על המילה באנגלית, ומחליפים או מוחקים אותה.</p>
+<p>הסימונים נשמרים במכשיר הזה, ואפשר לעצור ולהמשיך אחר כך. בסוף שולחים את הדוח מתחתית הדף.</p></div></header>
+<div class="bar"><div><span id="prog" aria-live="polite"></span><button id="next">למשפט הבא</button></div></div>
+<main><div id="list"></div>
+<section id="rep"><h2>דוח השינויים</h2><p id="left"></p><pre id="txt"></pre><div class="act"><a class="wa" id="wa" target="_blank" rel="noopener">שליחת הדוח בוואטסאפ</a><button id="copy">העתקת הדוח</button></div></section></main>
+<script>{
+const D=[{"n": 1, "m": "אלול", "he": "בְּחֹדֶשׁ אֱלוּל נוֹהֲגִים לְאַחֵל זֶה לָזֶה \"כְּתִיבָה וַחֲתִימָה טוֹבָה\".", "src": "מִתּוֹךְ הַהֲלָכָה", "en": "In Elul we wish each other \"a good inscription and sealing\" for the new year."}, {"n": 2, "m": "אלול", "he": "אֲנִי לְדוֹדִי וְדוֹדִי לִי.", "src": "שִׁיר הַשִּׁירִים", "en": "I am my beloved's, and my beloved is mine."}, {"n": 3, "m": "אלול", "he": "בְּמָקוֹם שֶׁרְצוֹנוֹ שֶׁל אָדָם, שָׁם הוּא נִמְצָא.", "src": "אִמְרָה חֲסִידִית", "en": "Where a person's will is, that is where the person truly is."}, {"n": 4, "m": "אלול", "he": "\"אֵין דָּבָר הָעוֹמֵד בִּפְנֵי הָרָצוֹן\"", "src": "עֲמָמִי", "en": "Nothing can stand in the way of the will."}, {"n": 5, "m": "תשרי", "he": "\"שׁוּבָה יִשְׂרָאֵל עַד ה' אֱלֹקֶיךָ\"", "src": "הוֹשֵׁעַ יד, ב", "en": "Return, O Israel, to the L-rd your G-d."}, {"n": 6, "m": "תשרי", "he": "\"וְשָׂמַחְתָּ בְּחַגֶּךָ\"", "src": "דְּבָרִים טז, יד", "en": "You shall rejoice in your festival."}, {"n": 7, "m": "תשרי", "he": "\"עִבְדוּ אֶת ה' בְּשִׂמְחָה\"", "src": "תְּהִלִּים ק, ב", "en": "Serve G-d with joy."}, {"n": 8, "m": "תשרי", "he": "\"בְּרֵאשִׁית בָּרָא אֱלֹקִים\"", "src": "בְּרֵאשִׁית א, א", "en": "In the beginning, G-d created."}, {"n": 9, "m": "מרחשון", "he": "\"מַעֲנֶה רַּךְ יָשִׁיב חֵמָה\"", "src": "מִשְׁלֵי טו, א", "en": "A gentle answer turns away anger."}, {"n": 10, "m": "מרחשון", "he": "\"כַּבֵּד אֶת אָבִיךָ וְאֶת אִמֶּךָ\"", "src": "שְׁמוֹת כ, יב", "en": "Honor your father and your mother."}, {"n": 11, "m": "מרחשון", "he": "\"יְהִי בֵיתְךָ פָּתוּחַ לִרְוָחָה\"", "src": "אָבוֹת א, ה", "en": "Let your home be wide open."}, {"n": 12, "m": "מרחשון", "he": "\"צַדִּיק יוֹדֵעַ נֶפֶשׁ בְּהֶמְתּוֹ\"", "src": "מִשְׁלֵי יב, י", "en": "A righteous person cares for his animals."}, {"n": 13, "m": "כסלו", "he": "\"אֵיזֶהוּ חָכָם? הַלּוֹמֵד מִכָּל אָדָם\"", "src": "אָבוֹת ד, א", "en": "Who is wise? One who learns from every person."}, {"n": 14, "m": "כסלו", "he": "מְעַט אוֹר דּוֹחֶה הַרְבֵּה חֹשֶׁךְ", "src": "עַל פִּי הַתַּנְיָא, פֶּרֶק יב", "en": "A little light dispels a lot of darkness."}, {"n": 15, "m": "כסלו", "he": "\"נֵר לְאֶחָד נֵר לְמֵאָה\"", "src": "שַׁבָּת קכב, א", "en": "A candle for one is a candle for a hundred."}, {"n": 16, "m": "כסלו", "he": "\"כִּי נֵר מִצְוָה וְתוֹרָה אוֹר\"", "src": "מִשְׁלֵי ו, כג", "en": "A mitzvah is a candle, and the Torah is light."}, {"n": 17, "m": "כסלו", "he": "\"מַעֲלִין בַּקֹּדֶשׁ וְאֵין מוֹרִידִין\"", "src": "שַׁבָּת כא, ב", "en": "In holy matters we go up, never down."}, {"n": 18, "m": "טבת", "he": "\"וְאָהַבְתָּ לְרֵעֲךָ כָּמוֹךָ\"", "src": "וַיִּקְרָא יט, יח", "en": "Love your fellow as yourself."}, {"n": 19, "m": "טבת", "he": "\"אִם אֵין אֲנִי לִי, מִי לִי?\"", "src": "אָבוֹת א, יד", "en": "If I am not for myself, who will be for me?"}, {"n": 20, "m": "טבת", "he": "\"הֱוֵי מְקַבֵּל אֶת כָּל הָאָדָם בְּסֵבֶר פָּנִים יָפוֹת\"", "src": "אָבוֹת א, טו", "en": "Greet every person with a cheerful face."}, {"n": 21, "m": "טבת", "he": "\"אֵיזֶהוּ גִּבּוֹר? הַכּוֹבֵשׁ אֶת יִצְרוֹ\"", "src": "אָבוֹת ד, א", "en": "Who is strong? One who controls his impulses."}, {"n": 22, "m": "שבט", "he": "\"אֵיזֶהוּ עָשִׁיר? הַשָּׂמֵחַ בְּחֶלְקוֹ\"", "src": "אָבוֹת ד, א", "en": "Who is rich? One who is happy with what he has."}, {"n": 23, "m": "שבט", "he": "\"כִּי הָאָדָם עֵץ הַשָּׂדֶה\"", "src": "דְּבָרִים כ, יט", "en": "A person is like a tree of the field."}, {"n": 24, "m": "שבט", "he": "\"אִם אֵין קֶמַח אֵין תּוֹרָה\"", "src": "אָבוֹת ג, יז", "en": "Without flour, there is no Torah."}, {"n": 25, "m": "שבט", "he": "\"אַל תֹּאמַר לִכְשֶׁאֶפָּנֶה אֶשְׁנֶה, שֶׁמָּא לֹא תִפָּנֶה\"", "src": "אָבוֹת ב, ד", "en": "Do not say \"I will study when I have time.\""}, {"n": 26, "m": "אדר", "he": "\"מִשֶּׁנִּכְנַס אֲדָר מַרְבִּין בְּשִׂמְחָה\"", "src": "תַּעֲנִית כט, א", "en": "When Adar begins, we increase in joy."}, {"n": 27, "m": "אדר", "he": "\"לַיְּהוּדִים הָיְתָה אוֹרָה וְשִׂמְחָה\"", "src": "אֶסְתֵּר ח, טז", "en": "The Jews had light and joy."}, {"n": 28, "m": "אדר", "he": "\"הֱוֵי רָץ לְמִצְוָה קַלָּה\"", "src": "אָבוֹת ד, ב", "en": "Run to do even a small mitzvah."}, {"n": 29, "m": "אדר", "he": "\"סוֹף מַעֲשֶׂה בְּמַחֲשָׁבָה תְּחִלָּה\"", "src": "לְכָה דוֹדִי", "en": "First think, then do."}, {"n": 30, "m": "ניסן", "he": "\"כִּי הִנֵּה הַסְּתָו עָבָר\"", "src": "שִׁיר הַשִּׁירִים ב, יא", "en": "For behold, the winter has passed."}, {"n": 31, "m": "ניסן", "he": "\"וְהִגַּדְתָּ לְבִנְךָ\"", "src": "שְׁמוֹת יג, ח", "en": "You shall tell your child."}, {"n": 32, "m": "ניסן", "he": "\"כָּל דִּכְפִין יֵיתֵי וְיֵיכֹל\"", "src": "הַגָּדָה שֶׁל פֶּסַח", "en": "All who are hungry, come and eat."}, {"n": 33, "m": "ניסן", "he": "\"דַּבֵּר אֶל בְּנֵי יִשְׂרָאֵל וְיִסָּעוּ\"", "src": "שְׁמוֹת יד, טו", "en": "Tell the people of Israel to go forward."}, {"n": 34, "m": "ניסן", "he": "\"לֹא הַבַּיְשָׁן לָמֵד\"", "src": "אָבוֹת ב, ה", "en": "One who is too shy to ask cannot learn."}, {"n": 35, "m": "אייר", "he": "\"כָּל יִשְׂרָאֵל עֲרֵבִים זֶה בָּזֶה\"", "src": "שְׁבוּעוֹת לט, א", "en": "All Jews are responsible for one another."}, {"n": 36, "m": "אייר", "he": "אַף פַּעַם לֹא אָבוּד", "src": "עַל פִּי הַיּוֹם יוֹם, י\"ד אִיָּר", "en": "It is never too late."}, {"n": 37, "m": "אייר", "he": "\"יְהִי כְבוֹד חֲבֵרְךָ חָבִיב עָלֶיךָ כְּשֶׁלָּךְ\"", "src": "אָבוֹת ב, י", "en": "Let your friend's honor be as dear as your own."}, {"n": 38, "m": "אייר", "he": "\"כְּאִישׁ אֶחָד בְּלֵב אֶחָד\"", "src": "רַשִׁ\"י, שְׁמוֹת יט, ב", "en": "As one person, with one heart."}, {"n": 39, "m": "סיון", "he": "\"נַעֲשֶׂה וְנִשְׁמָע\"", "src": "שְׁמוֹת כד, ז", "en": "We will do and we will hear."}, {"n": 40, "m": "סיון", "he": "\"מָה רַבּוּ מַעֲשֶׂיךָ ה'\"", "src": "תְּהִלִּים קד, כד", "en": "How great are Your works, L-rd!"}, {"n": 41, "m": "סיון", "he": "\"עֲשֵׂה לְךָ רַב, וּקְנֵה לְךָ חָבֵר\"", "src": "אָבוֹת א, ו", "en": "Find a teacher and gain a friend."}, {"n": 42, "m": "סיון", "he": "\"מִכָּל מְלַמְּדַי הִשְׂכַּלְתִּי\"", "src": "תְּהִלִּים קיט, צט", "en": "From all my teachers I have gained wisdom."}, {"n": 43, "m": "תמוז", "he": "\"לֹא עָלֶיךָ הַמְּלָאכָה לִגְמֹר\"", "src": "אָבוֹת ב, טז", "en": "You do not have to finish all the work."}, {"n": 44, "m": "תמוז", "he": "\"מַה טֹּבוּ אֹהָלֶיךָ יַעֲקֹב\"", "src": "בְּמִדְבַּר כד, ה", "en": "How good are your tents, O Jacob."}, {"n": 45, "m": "תמוז", "he": "\"הֱוֵי דָן אֶת כָּל הָאָדָם לְכַף זְכוּת\"", "src": "אָבוֹת א, ו", "en": "Judge every person favorably."}, {"n": 46, "m": "תמוז", "he": "\"בְּמָקוֹם שֶׁאֵין אֲנָשִׁים, הִשְׁתַּדֵּל לִהְיוֹת אִישׁ\"", "src": "אָבוֹת ב, ה", "en": "Where no one is leading, try to be a leader."}, {"n": 47, "m": "תמוז", "he": "\"עוֹלָם חֶסֶד יִבָּנֶה\"", "src": "תְּהִלִּים פט, ג", "en": "The world is built on kindness."}];
+const KEY='yoman-en-1';let S={};try{S=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+let open=null; // {n, i} מילה פתוחה, או {n, full:1}
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const words=d=>d.en.split(' '),st=n=>S[n]||(S[n]={w:{}});
+const changed=n=>{const s=S[n];return !!s&&(s.full!=null||Object.keys(s.w).length>0)};
+const done=n=>changed(n)||!!(S[n]&&S[n].ok);
+const result=d=>{const s=st(d.n);if(s.full!=null)return s.full;return words(d).map((w,i)=>i in s.w?s.w[i]:w).filter(x=>x!=='').join(' ')};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+function card(d){const s=st(d.n),o=open&&open.n===d.n?open:null;
+ const en=s.full!=null?`<del>${esc(d.en)}</del><br><b>${esc(s.full)}</b>`:words(d).map((w,i)=>`<button class="w${o&&o.i===i?' sel':''}" data-a="word" data-i="${i}">${i in s.w?`<del>${esc(w)}</del>${s.w[i]?`<ins>${esc(s.w[i])}</ins>`:''}`:esc(w)}</button>`).join('');
+ let ed='';
+ if(o&&o.i!=null){const w=words(d)[o.i];ed=`<div class="ed"><b>במקום <bdi>${esc(w)}</bdi>:</b><input id="inp" aria-label="המילה החדשה" autocomplete="off" value="${esc(s.w[o.i]||w)}"><button class="pri" data-a="rep">החלפה</button><button class="del" data-a="del">מחיקת המילה</button>${o.i in s.w?'<button data-a="undo">החזרת המקור</button>':''}<button data-a="close">סגירה</button></div>`}
+ if(o&&o.full)ed=`<div class="ed"><b>המשפט המלא באנגלית:</b><textarea id="inp" rows="2" aria-label="המשפט המלא">${esc(result(d))}</textarea><button class="pri" data-a="savefull">שמירה</button><button data-a="close">סגירה</button></div>`;
+ return `<div class="he">${esc(d.he)} <span class="src">(${esc(d.src)})</span></div><div class="en">${en}</div>${ed}<div class="act">${changed(d.n)?'<span class="st">תוקן</span><button data-a="reset">ביטול התיקון</button>':`<button class="ok" data-a="ok" aria-pressed="${!!s.ok}">✓ טוב</button>`}<button data-a="full">כתיבת המשפט מחדש</button></div>`}
+function report(){const ch=D.filter(d=>changed(d.n)),ok=D.filter(d=>!changed(d.n)&&S[d.n]&&S[d.n].ok).length,no=D.filter(d=>!done(d.n));
+ let t=`דוח בדיקת אנגלית, יומן שלהבות\nתקינים: ${ok} | לתיקון: ${ch.length} | לא נבדקו: ${no.length}`;
+ ch.forEach(d=>{t+=`\n\nמשפט ${d.n} (${d.m})\nהיה:\n${d.en}\nיהיה:\n${result(d)||'(למחוק את המשפט)'}`});
+ if(no.length)t+=`\n\nלא נבדקו: ${no.map(d=>d.n).join(', ')}`;return t}
+function sum(){const n=D.filter(d=>done(d.n)).length;$('prog').textContent=`נבדקו ${n} מתוך ${D.length}`;$('left').textContent=n<D.length?`נשארו עוד ${D.length-n} משפטים לבדיקה.`:'הכול נבדק, אפשר לשלוח.';const t=report();$('txt').textContent=t;$('wa').href='https://wa.me/?text='+encodeURIComponent(t);save()}
+const draw=n=>{$('c'+n).innerHTML=card(D.find(d=>d.n===n))};
+let h='',m='';D.forEach(d=>{if(d.m!==m){m=d.m;h+=`<h2>${m}</h2>`}h+=`<div class="c" id="c${d.n}"></div>`});$('list').innerHTML=h;D.forEach(d=>draw(d.n));sum();
+$('list').addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)return;const n=+b.closest('.c').id.slice(1),s=st(n),a=b.dataset.a,prev=open,d=D.find(x=>x.n===n);
+ const v=()=>$('inp').value.trim().replace(/\s+/g,' ');
+ if(a==='word')open={n,i:+b.dataset.i};else if(a==='full')open={n,full:1};else{
+ if(a==='ok')s.ok=!s.ok;
+ if(a==='rep'){const x=v();if(x===words(d)[open.i])delete s.w[open.i];else s.w[open.i]=x;s.ok=false}
+ if(a==='del'){s.w[open.i]='';s.ok=false}
+ if(a==='undo')delete s.w[open.i];
+ if(a==='savefull'){const x=v();if(x===d.en){delete s.full;s.w={}}else if(x!==result(d))s.full=x;s.ok=false}
+ if(a==='reset'){delete s.full;s.w={}}
+ open=null}
+ if(prev&&prev.n!==n)draw(prev.n);draw(n);sum();if(open){const i=$('inp');i.focus();if(open.i!=null)i.select()}});
+$('list').addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.id==='inp'&&e.target.tagName==='INPUT'){e.preventDefault();e.target.parentNode.querySelector('[data-a=rep]').click()}});
+$('next').onclick=()=>{const d=D.find(x=>!done(x.n));(d?$('c'+d.n):$('rep')).scrollIntoView({block:'start'})};
+$('copy').onclick=async()=>{let ok=true;try{await navigator.clipboard.writeText(report())}catch(e){ok=false;getSelection().selectAllChildren($('txt'))}$('copy').textContent=ok?'הועתק':'הטקסט סומן, אפשר להעתיק';setTimeout(()=>$('copy').textContent='העתקת הדוח',2500)};
+}</script></body></html>
